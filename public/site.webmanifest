@@ -1,0 +1,14 @@
+{
+    "name": "OmniLife",
+    "short_name": "OmniLife",
+    "icons": [
+      {
+        "src": "/logo.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      }
+    ],
+    "theme_color": "#050508",
+    "background_color": "#050508",
+    "display": "standalone"
+  }
