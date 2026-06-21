@@ -14,7 +14,7 @@ export const projects: Project[] = [
   },
   {
     id: "pl-legacy",
-    name: "Paul & Liz Legacy Holdings",
+    name: "JED Legacy Holdings",
     description:
       "A professional corporate website for a holdings company — modern design, service showcases, and lead generation funnels.",
     tags: ["Next.js", "Tailwind", "Framer Motion"],
